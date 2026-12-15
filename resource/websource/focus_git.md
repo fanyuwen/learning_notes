@@ -46,6 +46,7 @@
 + [javamelody](https://github.com/javamelody/javamelody)
 + [smart-socket](https://github.com/smartboot/smart-socket)
 + [ghidra](https://github.com/NationalSecurityAgency/ghidra)
++ [jolokia](https://github.com/jolokia/jolokia)
 + 学习资源
   + [toBeBetterJavaer](https://github.com/itwanger/toBeBetterJavaer)
   + [30-seconds-of-java](https://github.com/iluwatar/30-seconds-of-java)

@@ -218,7 +218,7 @@
 + 数据处理 [polars](https://pola.rs/)
 + 消息处理 [iggy](https://iggy.apache.org/)
 + [rust基金会](https://rustfoundation.org/)
-+ agent [rig](https://rig.rs/)
++ AI agent [rig](https://rig.rs/)
 
 ### AI
 

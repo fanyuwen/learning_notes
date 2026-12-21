@@ -10,6 +10,7 @@
 # AI
 
 + [ai-agent-book](https://github.com/bojieli/ai-agent-book)
++ [ai-agents-in-action-2nd-edition-cn](https://github.com/yixiangshijie/ai-agents-in-action-2nd-edition-cn)
 
 # data
 

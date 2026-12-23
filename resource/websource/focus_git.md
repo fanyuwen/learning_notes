@@ -107,5 +107,6 @@
 + [axum](https://github.com/tokio-rs/axum)
 + [reqwest](https://github.com/seanmonstar/reqwest)
 + [iced](https://github.com/iced-rs/iced)
++ [rune](https://github.com/anomalyco/rune)
 + 学习资源
   + [rust-course](https://github.com/sunface/rust-course)

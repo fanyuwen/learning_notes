@@ -131,6 +131,7 @@
 ### OTHER_LANGUAGE_FRAMEWORK
 + kotlin平台依赖注入框架 [koin](https://insert-koin.io/)
 + kotlin应用开发框架 [ktor](https://ktor.io/)
++ kotlin ORM库 [exposed](https://www.jetbrains.com/exposed/)
 + java/scala web框架 [play](https://www.playframework.com/)
 + go云原生微服务框架 [kratos](https://go-kratos.dev/) [go-zero](https://go-zero.dev/) [gofr](https://gofr.dev/)
 

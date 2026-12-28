@@ -200,6 +200,7 @@
 + node服务端开发框架 [nestjs](https://nestjs.com/)
 + 跨平台桌面应用程序开发框架 [electron](https://www.electronjs.org/) [tauri](https://tauri.app/)
 + 用于基于堆栈的虚拟机的二进制指令格式(web平台) [webassembly](https://webassembly.org/)
++ agent [mastra](https://mastra.ai/)
 
 ### C/C++_TOOL
 + 编译器 [tdm-gcc](https://jmeubank.github.io/tdm-gcc/) [gcc](https://gcc.gnu.org/) [clang](https://clang.llvm.org/) [mingw-w64](https://www.mingw-w64.org/)

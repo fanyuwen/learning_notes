@@ -350,6 +350,7 @@
 + [分布式超时与重试体系深度落地：别让超时重试引发线上雪崩](https://mp.weixin.qq.com/s/qYUxxbA720MSLzbc23fzwA)
 + [面试难题：分布式 Session 实现难点，这篇就够！](https://mp.weixin.qq.com/s/E5nMD2a3FPo-TIjk2Jz-qQ)
 + [分布式定时任务集群：保证任务只执行一次（面试完整版）](https://mp.weixin.qq.com/s/e8_7VZip28Mih2AVdVefVQ)
++ [分布式性能优化-关键基础设施](https://my.oschina.net/xiandafu/blog/19873779)
 
 ## 分布式锁
 
